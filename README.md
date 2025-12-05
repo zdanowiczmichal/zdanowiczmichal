@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+My name is Michal, and I am a Computer Engineering Student at Penn State University! I'm very interested in FPGA design, robotics software, and automation!
+
+Contact me on Linkedin or via email!
 <!--
 **zdanowiczmichal/zdanowiczmichal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
